@@ -1,0 +1,31 @@
+name: Request contact
+description: Ask to be put in touch with a groom's family.
+title: "Contact request for "
+labels: ["contact-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We'll forward your request to the groom's guardian. If they agree, we'll share contact details privately.
+        **Please don't post phone numbers here** — this page is public.
+  - type: input
+    id: profile-id
+    attributes:
+      label: Biodata ID
+      placeholder: AM-1001
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: Who is sending this?
+      placeholder: e.g. Bride's father / Bride herself / Bride's elder brother
+    validations:
+      required: true
+  - type: textarea
+    id: bride
+    attributes:
+      label: A little about the bride and her family
+      description: Age, education, district, profession — whatever you're comfortable sharing.
+    validations:
+      required: true

@@ -1,0 +1,75 @@
+name: Submit a biodata
+description: Ask for a groom's profile to be added to Ashfaq Matrimonial.
+title: "Biodata: "
+labels: ["biodata"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reaching out. Please fill in what you're comfortable sharing.
+        **Do not post phone numbers, NID or home addresses here** — this page is public. We'll ask for those privately.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: age
+    attributes:
+      label: Age
+    validations:
+      required: true
+  - type: input
+    id: height
+    attributes:
+      label: Height
+  - type: dropdown
+    id: religion
+    attributes:
+      label: Religion
+      options: [Islam, Hinduism, Buddhism, Christianity, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: marital
+    attributes:
+      label: Marital status
+      options: [Never married, Divorced, Widowed]
+    validations:
+      required: true
+  - type: input
+    id: district
+    attributes:
+      label: Home district
+  - type: input
+    id: lives-in
+    attributes:
+      label: Currently lives in
+  - type: input
+    id: education
+    attributes:
+      label: Education (degree and institution)
+  - type: input
+    id: profession
+    attributes:
+      label: Profession
+  - type: textarea
+    id: family
+    attributes:
+      label: Family details
+  - type: textarea
+    id: about
+    attributes:
+      label: About the groom
+  - type: textarea
+    id: looking-for
+    attributes:
+      label: Looking for
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Consent
+      options:
+        - label: The groom knows about this and agrees to have his biodata shown publicly.
+          required: true
